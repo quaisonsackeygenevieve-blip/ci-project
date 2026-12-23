@@ -7,5 +7,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python -mpy_compile app.py
-      - run: python -m py_unittest
+      - run: python -m py_compile app.py
+      - run: python -m unittest
